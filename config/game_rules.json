@@ -1,0 +1,19 @@
+{
+  "game": "中国福利彩票快乐8",
+  "play": "选九",
+  "currency": "CNY",
+  "cost_per_ticket": 2.0,
+  "rules_status": "unverified",
+  "verified_at": null,
+  "source_url": "https://www.cwl.gov.cn/",
+  "prizes_by_hits": {
+    "0": 2.0,
+    "4": 3.0,
+    "5": 5.0,
+    "6": 22.0,
+    "7": 225.0,
+    "8": 2000.0,
+    "9": 250000.0
+  },
+  "notes": "奖金金额为待核验配置示例。正式回测前必须依据官方现行规则更新并将 rules_status 改为 verified。浮动奖金、封顶及派奖条件可能影响实际收益。"
+}

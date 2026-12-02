@@ -1,0 +1,19 @@
+{
+  "windows": [
+    30,
+    100,
+    300
+  ],
+  "weights": {
+    "short_frequency": 0.45,
+    "medium_frequency": 0.35,
+    "long_frequency": 0.2
+  },
+  "avoid_extreme_overweighting": true,
+  "combination_count_default": 5,
+  "selection_size": 9,
+  "number_min": 1,
+  "number_max": 80,
+  "random_seed": 20261202,
+  "note": "仅为可复现的描述性评分参数，不代表有统计显著的预测优势。"
+}
